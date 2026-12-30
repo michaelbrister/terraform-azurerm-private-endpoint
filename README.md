@@ -6,7 +6,7 @@ Place the calling root beside this module, configure AzureRM there and replace t
 
 ```hcl
 module "private_endpoint" {
-  source                         = "../tf-module-azurerm-private-endpoint"
+  source                         = "../terraform-azurerm-private-endpoint"
   workload                       = "orders"
   environment                    = "dev"
   resource_group_name            = "rg-orders-dev-eus-01"

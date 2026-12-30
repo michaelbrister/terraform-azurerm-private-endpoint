@@ -1,4 +1,4 @@
-module github.com/michaelbrister/tf-module-azurerm-private-endpoint/test
+module github.com/michaelbrister/terraform-azurerm-private-endpoint/test
 
 go 1.26.0
 
